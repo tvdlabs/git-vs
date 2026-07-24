@@ -1,2 +1,2 @@
 print("hello world feature")
-pri
+print("hello world feature 2")
